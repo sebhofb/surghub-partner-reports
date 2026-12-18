@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-18",
+  "updated_at": "2026-12-18T09:46:20.196Z",
+  "source": "SURGhub, via SURGdash (Global Surgery Foundation)",
+  "registered_learners": 85684,
+  "enrolments": 132237,
+  "countries": 222,
+  "courses": 174,
+  "certificates": 42319,
+  "content_providers": 38,
+  "certification_rate_pct": 32,
+  "overall_satisfaction_pct": 92.2,
+  "likely_to_apply_pct": 92.1,
+  "satisfaction_responses": 45139,
+  "average_rating": 4.61,
+  "study_minutes": 21317011,
+  "study_years": 40.5,
+  "top_countries": [
+    {
+      "country": "India",
+      "iso2": "IN",
+      "enrolments": 10019,
+      "share_pct": 9
+    },
+    {
+      "country": "United States",
+      "iso2": "US",
+      "enrolments": 6967,
+      "share_pct": 6.3
+    },
+    {
+      "country": "Pakistan",
+      "iso2": "PK",
+      "enrolments": 6611,
+      "share_pct": 5.9
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "enrolments": 6266,
+      "share_pct": 5.6
+    },
+    {
+      "country": "Mexico",
+      "iso2": "MX",
+      "enrolments": 5104,
+      "share_pct": 4.6
+    },
+    {
+      "country": "United Kingdom",
+      "iso2": "GB",
+      "enrolments": 4457,
+      "share_pct": 4
+    },
+    {
+      "country": "Kenya",
+      "iso2": "KE",
+      "enrolments": 4058,
+      "share_pct": 3.6
+    },
+    {
+      "country": "Egypt",
+      "iso2": "EG",
+      "enrolments": 3825,
+      "share_pct": 3.4
+    },
+    {
+      "country": "Nigeria",
+      "iso2": "NG",
+      "enrolments": 3363,
+      "share_pct": 3
+    },
+    {
+      "country": "Ethiopia",
+      "iso2": "ET",
+      "enrolments": 3136,
+      "share_pct": 2.8
+    }
+  ]
+}
